@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /logout/
+
+Sitemap: https://lt-eng-platform.github.io/sitemap.xml
