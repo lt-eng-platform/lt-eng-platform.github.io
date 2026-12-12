@@ -1,0 +1,7 @@
+/* Marigold Lane Bakery (fictional). */
+:root { --brand: #b5651d; --accent: #f2c14e; }
+body { font-family: Georgia, "Times New Roman", serif; color: #222; margin: 0; }
+header, main, footer { max-width: 52rem; margin: 0 auto; padding: 1rem; }
+.brand { color: var(--brand); font-size: 1.5rem; }
+nav a { margin-right: 1rem; color: var(--brand); }
+.notice { background: #fff6e0; border-left: 4px solid var(--accent); padding: .5rem 1rem; }
